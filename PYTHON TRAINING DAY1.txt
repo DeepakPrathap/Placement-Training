@@ -1,0 +1,145 @@
+______PYTHON______
+
+DATATYPES:-
+1.Numeric datatypes - int,float,complex
+2.string "          - str
+3.sequence types    - list,tuple,range
+4.binary "          -bytes,bytearray
+5.mapping  "        - dict
+___________________________________________________
+Fastest programming lang:-
+1.C++(stock market)
+2.java
+3.Python(Netflix)
+___________________________________________________
+a=10
+print(id(a))
+->gives the address of a.
+print(type(a))
+->gives the type of a.ie(int,str etc...)
+___________________________________________________
+
+TYPE CONVERSION/CASTING..
+1.int()
+2.float()
+3.complex()
+4.bool()
+5.str()
+etc..
+___________________________________________________
+To take multiple input in single line code.
+in c:
+scanf(%d %d %d ,&a,&b,&c)
+
+in python:
+map is used.
+a,b=map(int,input(enter the nums).split())
+split can be anything,if not given it is space by default.
+the input needs to be provided using the split in between.
+eg:-
+a,b=map(int,input(enter the nums).split("#"))
+input should be given in this form:-
+10#20
+
+____________________________________________________________
+
+OPERATORS
+
+1.Arithmetic operators(+,-,*,/,//(Floor division only in python),%,**)
+2.relational or comparison(<,>,<=,>=)
+      chaining is possible ie :- 10<20<30  -> True
+                                 10<20>50  -> False
+3.logical(AND,OR,NOT)
+4.special operators (ONLY IN PYTHON)
+	1.is
+	2.is not
+	3.in
+	4.not in
+5.Assignment operators(=,+=,-=,*=,/=,%=,//= etc...)
+6.Bitwise operator(&(AND) , |(OR) , ~(NOT) , ^(XOR) , <<(left shift) , >>(right shift))
+	a=5  -> 101
+	b=7  -> 111
+	c=a&b ->101
+	print(c)
+	5
+	d=a|b
+	print(d)
+	7	
+	print(~a)
+	-6
+	e=-7
+	print(~e)
+	6
+    XOR:-
+	even no: of 1's -> 0
+	odd no: of 1's  -> 1	
+	if we XOR the same no: we get 0
+    
+    Left Shift:
+	10<<2    ->1010  (shift 2 decimal points to the left)
+	   o/p:- 101000
+	
+	10>>2    ->1010
+	   o/p:-   0010
+	  
+	10<<14
+	   o/p:-101000000000000000
+	left shift formula:-
+			x*2^y
+	Right Shift formula:-
+			x/2^y
+
+_____________________________________________________________________________________________________________________________
+
+OPERATOR PRESEDENCE
+
+priority :- () > ** > /,*,% > +,-
+ eg:- 
+
+_____________________________________________________________________________________________________________________________
+
+CODEFORCE4a
+ans:-
+	w=int(input())
+	if w%2!=0 of w==2:
+		print("NO")
+	else:
+	print("YES")
+_____________________________________________________________________________________________________________________________
+
+CODEFORCE 791a
+ans:-
+x,y=map(int,input().split())
+z=0
+while(x<=y):
+    x=x*3
+    y=y*2
+    z+=1
+print(z)
+____________________________________________________________________________________________________________________________
+
+CODEFORCE 466a
+ans:-
+WRONG ANSWER(need to check)
+--------------------------
+from math import ceil
+
+x,y,z,k=map(int,input().split())
+g=x/y
+if(g<=1):
+    print(k)
+else:
+    s=g*k
+m=x*z
+if(m<=s):
+    print(ceil(m))
+else:
+    print(ceil(s))
+
+Correct Answer:-
+--------------------------
+n,m,a,b=map(int,input().split())
+if a*m<b:
+	print(a*n)
+else:
+	print(((n//m)*b)+min(b,(n%m)*a))

@@ -1,0 +1,157 @@
+PLACEMENT TRAINING DAY2
+---------------------------------------
+
+1.find reverse of a number.
+ans:-
+num = int(input("Enter a number: "))
+reversed_num = 0
+
+while num != 0:
+    digit = num % 10
+    reversed_num = reversed_num * 10 + digit
+    num //= 10
+
+print(reversed_num)
+_________________________________________________________________________________________
+
+2.find if the number is Armstrong or not.
+ans:-
+num = int(input("Enter a number: "))
+num2=num
+l=len(str(num))
+s = 0
+
+while num != 0:
+    digit = num % 10
+    s=s+digit**3
+    num //= 10
+
+if(s==num2):
+    print("armstrong")
+else:
+    print("not armstrong")
+_____________________________________________________________________________________________
+
+3.pattern->  num=21342
+	     2^5+1^4+3^3+4^2+2^1
+ans:-
+num = int(input("Enter a number: "))
+num2=0
+while num!=0:
+    digit=num%10
+    num2=num2*10+digit
+    num=num//10
+print(num2)
+l=len(str(num2))
+s = 0
+while num2 != 0:
+    digit = num2 % 10
+    s=s+digit**l
+    l=l-1
+    num2 //= 10
+print(s)
+
+O/P:-
+Enter a number: 21342
+24312
+78
+________________________________________________________________________________
+
+4.CODEFORCES 1560a
+ans:-
+t=int(input("enter the number of test cases: "))
+for i in range(t):
+    n = int(input("Enter a number: "))
+    i=0
+    k=1
+    while 1:
+        if i%3!=0 and i%10!=3:
+            if k==n:
+                print(i)
+                break
+            k+=1
+        i+=1    
+______________________________________________________________________________________
+
+5.prime or not
+n=int(input("enter the num"))
+flag=0
+for i in range(2,int(n**0.5)+1):                       //n**0.5 -> root of a number
+    if(n%i==0):
+        print("not prime")
+        flag=1
+        break
+    
+if flag==0:
+    print("prime")
+__________________________________________________________________________________________
+
+LIST IN PYTHON
+---------------
+Address of elemet=base Address+(offset*size of datatype)
+ways to create a list...
+	1.l=[1,2,"deepak"]
+	2.l=list(map(int,input().split()))        //single datatype list(cannot have mixture of int,string etc)
+	3.input().split()                         //only string
+
+we have both positive and negative indexing
+list methods:-
+  1.list.append() add element to end of list
+  2.list.insert(position,value) -adds the value to the specified position
+  3.list.extend(values in list format)          //we cannot use extend with a single element.it can be a string,list etc.
+  4.list.pop()          //to remove the last element
+  5.list.remove(element)	// this removes the specified element from the list
+  6.list.clear()                //clears the entire list
+  7.list.pop(indexvalue)        //removes the value at the particular index
+  8.list.sort()
+  9.list.reverse()
+  10.list.sort(reverse=True)    //to sort in descending order
+  11.list.index[element]        //returns the index of the first occurance
+  12.list.count(element)
+  13.list.copy()
+
+Slicing in python....
+  print(list[2:])               //prints elements from 2nd element till end
+  print(list[2:6:2])              //prints 2nd and  4th element
+  print(list[-4:-1])            //negative indexing
+  print(list[::-1])             //to find reverse
+________________________________________________________________________________________________________
+PROBLMS(LIST)
+
+1.print the elements of a list without repetition.
+ans:-
+list=input("enter the list").split()
+list2=[]
+for i in list:
+    if i not in list2:  
+        list2.append(i)
+print(list2)
+
+
+2.print elements occurring odd no of times.
+list=input("enter the list").split()
+list2=[]
+for i in list:
+    if i not in list2:
+        x=list.count(i)
+        if x%2 !=0:
+            list2.append(i)
+print(list2)
+
+
+
+3.
+ans:-
+l=[6,2,1,4,3,7,5]
+l.sort()
+res=[]
+for i in l:
+    if i%2!=0:
+        res.append(i)
+    else:
+        res.insert(0,i)
+print(res)   
+
+O/P
+---
+[6, 4, 2, 1, 3, 5, 7]
